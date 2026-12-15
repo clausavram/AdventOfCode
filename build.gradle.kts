@@ -1,7 +1,7 @@
 plugins {
-    kotlin("jvm") version "2.2.20"
+    kotlin("jvm") version "2.5.0"
     java
-    id("com.intershop.gradle.javacc") version "4.0.1"
+    id("com.intershop.gradle.javacc") version "7.0.0"
 }
 
 group = "org.example"
@@ -13,6 +13,10 @@ repositories {
 
 dependencies {
     implementation(kotlin("stdlib"))
+}
+
+kotlin {
+    jvmToolchain(25)
 }
 
 javacc {
